@@ -1,0 +1,8 @@
+Привет! 
+Это текст в QTextBrowser. Кликни на ссылку, чтобы открыть документацию! 
+asdf
+asdfas
+sdfgsdfr
+
+
+dsfgsdfgadfasd
