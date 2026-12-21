@@ -1,8 +1,4 @@
-Привет! 
-Это текст в QTextBrowser. Кликни на ссылку, чтобы открыть документацию! 
-asdf
-asdfas
-sdfgsdfr
-
-
-dsfgsdfgadfasd
+1
+2 3 5 10
+45645
+334
